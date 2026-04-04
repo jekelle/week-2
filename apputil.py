@@ -1,7 +1,10 @@
 import numpy as np
 
-
-# update/add code below ...
+def ways(n):
+    n = int(n)
+    if n < 0:
+        return 0
+    return n // 5 + 1
 
 def ways(n):
     return None
