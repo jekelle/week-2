@@ -6,11 +6,12 @@ def ways(n):
         return 0
     return n // 5 + 1
 
-def ways(n):
-    return None
-
 def lowest_score(names, scores):
-    return None
+    names = np.asarray(names)
+    scores = np.asarray(scores)
+    return names[np.argmin(scores)]
 
 def sort_names(names, scores):
-    return None
+    names = np.asarray(names)
+    scores = np.asarray(scores)
+    return names[np.argsort(scores)[::-1]].tolist()
